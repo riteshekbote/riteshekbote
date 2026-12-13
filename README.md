@@ -2,7 +2,7 @@
 
 # Ritesh Ekbote
 
-**Bug bounty hunter · Security researcher · Automation engineer**
+**Bug bounty hunter · Security researcher**
 
 I build automated systems that perform continuous, authorized security research —
 multi-model AI pipelines, target inventory, recon, lead discovery, triage, and verification —
